@@ -1,0 +1,50 @@
+# ============================================================================
+# .gitignore - Prevent committing sensitive files
+# ============================================================================
+
+# Sensitive configuration files
+.bootstrap-config
+terraform/terraform.tfvars
+terraform/backend.tf
+terraform-outputs.json
+.env
+
+# Terraform files
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/tfplan
+terraform/*.tfstate
+terraform/*.tfstate.backup
+
+# Node.js
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.tar.gz
+
+# Security scan results
+*-results.json
+security-scorecard.json
+image-provenance.json
+
+# Temporary files
+/tmp/
+*.tmp
